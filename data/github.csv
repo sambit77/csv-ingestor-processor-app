@@ -1,0 +1,8 @@
+login,name,email,role,two_factor,last_active
+asha-dev,Asha R,asha@acme.com,admin,false,2026-12-03
+rmehta,Rohan Mehta,rohan@acme.com,member,true,2026-11-29
+priyan,Priya Nair,,member,true,2026-11-20
+jsmith,John Smith,,member,true,2026-10-01
+ci-bot,CI Bot,ci@acme.com,admin,false,2026-12-07
+ghost42,,someone@gmail.com,member,false,not-a-date
+RMehta,Rohan  Mehta,ROHAN@ACME.COM,member,true,2026-11-29

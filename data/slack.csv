@@ -1,0 +1,7 @@
+id,real_name,email,is_bot,deleted
+U1,Asha Rao,ASHA.RAO@ACME.COM,false,false
+U2,Rohan Mehta,rohan.mehta@acme.com,false,true
+U3,Priya Nair,priya.nair@acme.com,false,false
+U4,Deploy Bot,,true,false
+U5,Neha Gupta,neha.gupta@acme.com,false,false
+U1,Asha Rao,asha.rao@acme.com,false,false

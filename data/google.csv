@@ -1,0 +1,7 @@
+email,name,status,is_admin,last_login,aliases
+asha.rao@acme.com,Asha Rao,active,true,2026-12-01,asha@acme.com
+rohan.mehta@acme.com,Rohan Mehta,active,false,2026-11-30,rohan@acme.com
+priya.nair+work@acme.com,Priya Nair,ACTIVE,false,2026-06-01,
+john.smith@acme.com,John Smith,active,false,never,
+kiran.das@acme.com,Kiran Das,active,false,2026-12-02,
+old.vendor@acme.com,Old Vendor,suspended,false,2025-01-10,

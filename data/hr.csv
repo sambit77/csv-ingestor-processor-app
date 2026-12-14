@@ -1,0 +1,9 @@
+employee_id,full_name,email,status,termination_date
+E001,Asha Rao,asha.rao@acme.com,active,
+E002,"Mehta, Rohan",Rohan.Mehta@Acme.com ,terminated,2026-10-15
+E003,Priya  Nair,priya.nair@acme.com,Active,
+E004,John Smith,john.smith@acme.com,active,
+E005,John Smith,john.smith2@acme.com,active,
+E006,Kiran Das,kiran.das@acme.com,terminated,15/11/2026
+E006,Kiran Das,kiran.das@acme.com,active,
+E007,Neha Gupta,,active,

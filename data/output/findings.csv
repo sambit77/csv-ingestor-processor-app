@@ -1,0 +1,6 @@
+"ACCOUNT","DETAIL","EMPLOYEEID","RULE","SEVERITY","SOURCE"
+"asha-dev","","E001","ADMIN_WITHOUT_2FA","HIGH","asha r"
+"ci-bot","","","ADMIN_WITHOUT_2FA","HIGH","ci bot"
+"kiran.das@acme.com","HR Said terminated","E006","TERMINATED_WITH_ACCESS","HIGH","kiran das"
+"rmehta","HR Said terminated","E002","TERMINATED_WITH_ACCESS","HIGH","rohan mehta"
+"rohan.mehta@acme.com","HR Said terminated","E002","TERMINATED_WITH_ACCESS","HIGH","rohan mehta"
